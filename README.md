@@ -1,5 +1,5 @@
 # Termi: The Ultimate Minimalist Terminal
-**Alacritty + Tmux + Zsh** — A unified, high-performance terminal environment that works identically on macOS, Linux, and Windows.
+**Alacritty + Tmux + Zsh** — One terminal setup for macOS, Linux and WSL (tmux + Zsh), with a PowerShell variant for native Windows.
 
 ## 🚀 Installation
 
@@ -8,7 +8,7 @@ Runs the universal setup script. Detects OS, installs dependencies (brew/apt/apk
 
 1.  **Clone & Run:**
     ```bash
-    git clone https://github.com/your-username/termi ~/.termi
+    git clone https://github.com/Xyloforge/termi ~/.termi
     cd ~/.termi
     ./setup.sh install
     ```
@@ -25,7 +25,7 @@ Installs Alacritty, FZF, Zoxide, Bat, and Oh My Posh configured dynamically with
 1.  Open **PowerShell as Administrator**.
 2.  Clone the repo:
     ```powershell
-    git clone git@github.com:Xyloforge/termi.git $HOME\termi
+    git clone https://github.com/Xyloforge/termi $HOME\termi
     cd $HOME\termi
     ```
 3.  Set the execution policy so scripts can run:
@@ -44,7 +44,7 @@ Automated setup that seamlessly installs **WSL (Alpine Linux)** inside, but beha
 1.  Open **PowerShell as Administrator**.
 2.  Clone the repo:
     ```powershell
-    git clone git@github.com:Xyloforge/termi.git $HOME\termi
+    git clone https://github.com/Xyloforge/termi $HOME\termi
     cd $HOME\termi
     ```
 3.  Set the execution policy so scripts can run:
